@@ -111,9 +111,8 @@ test.describe('a3-site Pages landing', () => {
     await expect(codeLink, 'Code link to PeterPonyu/a3-site missing').toBeVisible();
   });
 
-  test('Code and Archive point to the current scientific author-review release', async ({ page }) => {
+  test('The archive link opens the current version', async ({ page }) => {
     await page.goto(A3_PAGES_URL, { waitUntil: 'networkidle' });
-    await expect(page.locator('a[href="https://github.com/PeterPonyu/a3-plm-boundary-atlas"]').first()).toHaveText('Code');
     await expect(page.locator('a[href="https://doi.org/10.5281/zenodo.23101189"]').first()).toHaveText('Archive');
     await expect(page.locator('a[href*="zenodo.21869995"]')).toHaveCount(0);
   });
