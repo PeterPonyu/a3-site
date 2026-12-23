@@ -1,12 +1,12 @@
 {
-  "name": "a3-site-pages-landing-tests",
+  "name": "a3-site-tests",
   "version": "1.0.0",
   "private": true,
-  "description": "Browser policy gate for the a3-site GitHub Pages code leaf",
+  "description": "Browser tests of the page in ../docs",
   "type": "module",
   "scripts": {
+    "start": "node serve.mjs",
     "test": "playwright test",
-    "test:headed": "playwright test --headed",
     "report": "playwright show-report"
   },
   "devDependencies": {
