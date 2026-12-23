@@ -7,7 +7,7 @@ export const SITE = {
   mark: 'A3',
   title: 'Protein language-model substitution-score study',
   kicker: 'LLR strip · fold-stability proxy',
-  lead: 'Public site leaf for this GitHub repository. The code and version archive are an author-review release under SCIENTIFIC_HOLD, not a journal submission or external clinical validation. Not a published article. This page does not include figures or result numbers.',
+  lead: 'Public site leaf for this GitHub repository. Not a published article. This page does not include figures or result numbers.',
   physicalObject:
     'Protein language-model substitution scores treated as a fold-stability proxy, not a binding-partner ΔΔG.',
   primaryClaim: '',
@@ -30,7 +30,7 @@ export type BadgeConfig = {
 export const BADGES = {
   code: {
     label: 'Code',
-    href: 'https://github.com/PeterPonyu/a3-plm-boundary-atlas',
+    href: 'https://doi.org/10.5281/zenodo.23101189',
     enabled: true,
   } satisfies BadgeConfig,
   site: {
