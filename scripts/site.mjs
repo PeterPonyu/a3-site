@@ -17,6 +17,3 @@ export const numbers = [
   '10', '100', '1000', '2.3', '4.6', '6.9', // natural logarithms
   '2026.10.02', '2026', '4.0', '404', // version and licence of the archive; the 404 page
 ];
-
-/** Words that the page does not use. */
-export const words = /unpublished results|未发表|\bSOTA\b|AUROC|under review|submitted to|manuscript under|cite this manuscript|biorxiv|bibtex/i;

@@ -13,8 +13,8 @@ test('draws human ubiquitin with the published BLOSUM62 matrix', async ({ page }
   expect(createHash('sha256').update(table).digest('hex')).toBe('7391a97e3598a1bf317066776c4ade12aa26d92bb5260b64b8de9449bdbdef8e');
 });
 
-test('says that it shows no model scores', async ({ page }) => {
-  await expect(page.locator('#plate')).toContainText('No model scores are shown.');
+test('names the matrix that is drawn', async ({ page }) => {
+  await expect(page.locator('#plate')).toContainText('Size: BLOSUM62 score.');
 });
 
 test('the fields, the buttons and the arrow keys choose a substitution', async ({ page }) => {
