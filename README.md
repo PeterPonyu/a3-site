@@ -1,10 +1,8 @@
-# Scores that protein language models give to variants
+# Protein language-model scores for single substitutions
 
-A protein language model scores any single substitution from the sequence alone. The study asks what the score stands for: the stability of the fold, or the binding to a partner.
+Protein language models score amino-acid substitutions from the sequence alone. The study examines whether the scores reflect fold stability or binding to a partner.
 
 Page of the study: https://peterponyu.github.io/a3-site/. Archive: https://doi.org/10.5281/zenodo.23101189 (CC BY 4.0).
-
-The study is not published yet. Its results will be in the article, so please add no result, figure or data file here before that.
 
 ## Files
 

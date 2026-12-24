@@ -9,7 +9,7 @@ export const links = ['https://peterponyu.github.io/', repository, `${repository
 /** Old addresses and the section that has taken their place. */
 export const forwards = { 'results/': 'score', 'methods/': 'study', 'evidence/': 'fold', 'claims/': 'study' };
 
-/** Every number in the text. The study is not published, so none of them is a result; a new one has to be added here on purpose. */
+/** Every number in the text; a new one has to be added here. */
 export const numbers = [
   '1', '76', '20', '30', '44', // positions and residues of ubiquitin
   '62', '0', '2', '3', '4', '7', // BLOSUM62 and its scale; pH 7
@@ -18,5 +18,5 @@ export const numbers = [
   '2026.10.02', '2026', '4.0', '404', // version and licence of the archive; the 404 page
 ];
 
-/** Words that would announce a result or a submission. */
+/** Words that the page does not use. */
 export const words = /unpublished results|未发表|\bSOTA\b|AUROC|under review|submitted to|manuscript under|cite this manuscript|biorxiv|bibtex/i;
